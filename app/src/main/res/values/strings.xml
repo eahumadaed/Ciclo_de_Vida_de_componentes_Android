@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Ciclo de Vida de componentes Android</string>
+    <string name="counter_label">Contador en MainActivity</string>
+    <string name="counter_value">0</string>
+    <string name="increment_button">Incrementar</string>
+    <string name="decrement_button">Decrementar</string>
+    <string name="fragment_title">Contador en CounterFragment</string>
+</resources>
